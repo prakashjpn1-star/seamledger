@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "style_revision_id": "tiruppur-overshirt-r2",
+  "targets": [
+    {
+      "point_id": "chest-half",
+      "size_id": "S",
+      "raw_units": "980",
+      "effective_units": "980",
+      "override_review": "NONE"
+    },
+    {
+      "point_id": "chest-half",
+      "size_id": "M",
+      "raw_units": "1000",
+      "effective_units": "1000",
+      "override_review": "NONE"
+    },
+    {
+      "point_id": "chest-half",
+      "size_id": "L",
+      "raw_units": "1025",
+      "effective_units": "1030",
+      "override_review": "REVIEW_REQUIRED"
+    },
+    {
+      "point_id": "chest-around",
+      "size_id": "S",
+      "raw_units": "1960",
+      "effective_units": "1960",
+      "override_review": "NONE"
+    },
+    {
+      "point_id": "chest-around",
+      "size_id": "M",
+      "raw_units": "2000",
+      "effective_units": "2000",
+      "override_review": "NONE"
+    },
+    {
+      "point_id": "chest-around",
+      "size_id": "L",
+      "raw_units": "2060",
+      "effective_units": "2060",
+      "override_review": "NONE"
+    }
+  ],
+  "numeric_result": "PASS",
+  "fit_decision": "PENDING",
+  "release_blockers": [
+    "MISSING_MEASUREMENT",
+    "FIT_DECISION_REQUIRED",
+    "OVERRIDE_REVIEW_REQUIRED"
+  ]
+}

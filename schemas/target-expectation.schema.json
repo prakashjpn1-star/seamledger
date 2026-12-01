@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SeamLedger hand-derived target and review expectations",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "style_revision_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "targets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "point_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+          },
+          "size_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+          },
+          "raw_units": {
+            "type": "string",
+            "pattern": "^(0|-?[1-9][0-9]*)$"
+          },
+          "effective_units": {
+            "type": "string",
+            "pattern": "^(0|-?[1-9][0-9]*)$"
+          },
+          "override_review": {
+            "enum": [
+              "NONE",
+              "CURRENT",
+              "REVIEW_REQUIRED"
+            ]
+          }
+        },
+        "required": [
+          "point_id",
+          "size_id",
+          "raw_units",
+          "effective_units",
+          "override_review"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 6000,
+      "uniqueItems": false
+    },
+    "numeric_result": {
+      "enum": [
+        "PASS",
+        "FAIL",
+        "MISSING",
+        "NOT_EVALUATED"
+      ]
+    },
+    "fit_decision": {
+      "enum": [
+        "PENDING",
+        "APPROVED",
+        "CHANGES_REQUIRED",
+        "ACCEPTED_EXCEPTION"
+      ]
+    },
+    "release_blockers": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+      },
+      "maxItems": 5000,
+      "uniqueItems": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "style_revision_id",
+    "targets",
+    "numeric_result",
+    "fit_decision",
+    "release_blockers"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "sample_id": "sample-overshirt-m-01",
+  "observation_revision_id": "sample-m-chest-r1",
+  "size_id": "M",
+  "point_id": "chest-half",
+  "unit": "TENTH_MILLIMETRE",
+  "state": "MEASURED",
+  "observed_units": "1005"
+}

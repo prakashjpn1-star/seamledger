@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "style_revision_id": "tiruppur-overshirt-r2",
+  "predecessor_id": "tiruppur-overshirt-r1",
+  "unit": "TENTH_MILLIMETRE",
+  "base_size_id": "M",
+  "sizes": [
+    {
+      "size_id": "S",
+      "label": "S"
+    },
+    {
+      "size_id": "M",
+      "label": "M"
+    },
+    {
+      "size_id": "L",
+      "label": "L"
+    }
+  ],
+  "points": [
+    {
+      "point_id": "chest-half",
+      "kind": "GRADED",
+      "label": "Half chest laid flat",
+      "base_units": "1000",
+      "adjacent_steps": [
+        {
+          "lower_size_id": "S",
+          "upper_size_id": "M",
+          "units": "20"
+        },
+        {
+          "lower_size_id": "M",
+          "upper_size_id": "L",
+          "units": "25"
+        }
+      ],
+      "tolerance_minus": "5",
+      "tolerance_plus": "5"
+    },
+    {
+      "point_id": "chest-around",
+      "kind": "DERIVED",
+      "label": "Chest circumference",
+      "terms": [
+        {
+          "point_id": "chest-half",
+          "coefficient": {
+            "numerator": "2",
+            "denominator": "1"
+          }
+        }
+      ],
+      "intercept": {
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "lower": "1800",
+      "upper": "2500",
+      "tolerance_minus": "10",
+      "tolerance_plus": "10"
+    }
+  ],
+  "overrides": [
+    {
+      "point_id": "chest-half",
+      "size_id": "L",
+      "units": "1030",
+      "reviewer_id": "fit-reviewer-bengaluru",
+      "reviewed_raw_units": "1020",
+      "reason": "Retain the reviewed ease allowance for L."
+    }
+  ]
+}
